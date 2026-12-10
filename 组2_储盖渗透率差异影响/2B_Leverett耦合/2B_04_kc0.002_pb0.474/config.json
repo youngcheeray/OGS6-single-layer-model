@@ -1,0 +1,19 @@
+{
+  "case_id": "2B_04_kc0.002_pb0.474",
+  "label": "2B k_c=0.002mD, p_b=0.474MPa",
+  "group": "组2_储盖渗透率差异影响",
+  "subgroup": "2B_Leverett耦合",
+  "axially_symmetric": true,
+  "is_lisui_main": false,
+  "dip_deg": 0.0,
+  "right_bc": "closed",
+  "h_cap": 16.0,
+  "cap_props": {
+    "k_mD": 0.002,
+    "pb_Pa": 474000.0,
+    "phi": 0.06,
+    "swr": 0.3
+  },
+  "dp_inj_MPa": 1.5,
+  "t_end_yr": 300.0
+}

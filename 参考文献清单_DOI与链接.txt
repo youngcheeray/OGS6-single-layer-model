@@ -1,0 +1,114 @@
+================================================================================
+丽水 36-1 气田瓯江组单套储层-盖层 CO2 羽流突破机理研究 — 参考文献清单
+================================================================================
+说明：本清单按研究组与建模方法分类整理，包含作者、年份、完整题目、期刊卷期页码、
+      DOI 链接及可公开获取的官方机构库（Open-Access）链接，方便通过高校图书馆或
+      Open-Access 链接直接下载原文 PDF。
+
+--------------------------------------------------------------------------------
+一、OGS6 数值求解器与官方 Benchmark 基准参考
+--------------------------------------------------------------------------------
+[1] Bilke, L., Flemisch, B., Kalbacher, T., Kolditz, O., Helmig, R., & Nagel, T. (2019).
+    Title: Development of Open-Source Porous Media Simulators: Principles and Experiences
+    Journal: Transport in Porous Media, 130(1), 337–361.
+    DOI: https://doi.org/10.1007/s11242-019-01310-1
+    Role: OpenGeoSys 6 (OGS6) 开源多孔介质模拟平台核心文献。
+
+[2] OpenGeoSys 6 Official Benchmark — TwoPhaseFlowPP (Liakopoulos & McWhorter)
+    Title: Two-phase flow with P-P formulation (Liakopoulos 2D gravity drainage & McWhorter capillary imbibition)
+    Docs (Liakopoulos): https://www.opengeosys.org/docs/benchmarks/two-phase-flow/liakopoulos/
+    Docs (McWhorter):   https://www.opengeosys.org/docs/benchmarks/two-phase-flow/mcwhorter/
+    Process Docs:       https://www.opengeosys.org/docs/processes/two-phase-flow/
+    Role: 本研究三组单套储盖模型的直接基础 OGS6 Benchmark（TWOPHASE_FLOW_PP 过程、
+          Van Genuchten 毛细/相渗本构、Dirichlet 压力边界与重力项配置均直接继承自该基准）。
+
+--------------------------------------------------------------------------------
+二、第 1 组：不同盖层倾角（0°–10°）与封闭/开放含水层羽流运移及突破机理
+--------------------------------------------------------------------------------
+[3] Hesse, M. A., Orr, F. M., & Tchelepi, H. A. (2008).
+    Title: Gravity currents with residual trapping
+    Journal: Journal of Fluid Mechanics, 611, 35–60.
+    DOI: https://doi.org/10.1017/S002211200800219X
+    Role: 倾斜盖层下 CO2 重力流上倾运移与浮力分解经典理论文献（第 1 组倾角机理核心依据）。
+
+[4] Nordbotten, J. M., Celia, M. A., & Bachu, S. (2005).
+    Title: Injection and Storage of CO2 in Deep Saline Aquifers: Analytical Solution for CO2 Plume Evolution During Injection
+    Journal: Transport in Porous Media, 58(3), 339–360.
+    DOI: https://doi.org/10.1007/s11242-004-0670-9
+    Role: 黏性驱替与重力超覆竞争（重力数 Gamma / N_g）奠基文献。
+
+[5] MacMinn, C. W., Szulczewski, M. L., & Juanes, R. (2010).
+    Title: CO2 migration in saline aquifers. Part 1. Capillary trapping under slope and groundwater flow
+    Journal: Journal of Fluid Mechanics, 662, 329–351.
+    DOI: https://doi.org/10.1017/S0022112010003319
+    Role: 倾斜储层内斜坡浮力驱动羽流拉薄展布与残余捕集定量模型。
+
+[6] Goater, A. L., Bijeljic, B., & Blunt, M. J. (2013).
+    Title: Dipping open aquifers—The effect of top-surface topography and heterogeneity on CO2 storage efficiency
+    Journal: International Journal of Greenhouse Gas Control, 17, 318–331.
+    DOI: https://doi.org/10.1016/j.ijggc.2013.04.015
+    Role: 开放倾斜含水层（0°–10°）倾角与顶面构造起伏对 CO2 运移及封存效率影响。
+
+[7] Zhou, Q., Birkholzer, J. T., Tsang, C.-F., & Rutqvist, J. (2008).
+    Title: A method for quick assessment of CO2 storage capacity in closed and semi-closed saline formations
+    Journal: International Journal of Greenhouse Gas Control, 2(4), 626–639.
+    DOI: https://doi.org/10.1016/j.ijggc.2008.02.004
+    Open-Access (LBNL eScholarship): https://escholarship.org/uc/item/7h29t28k
+    Open-Access (DOE OSTI):          https://www.osti.gov/biblio/932805
+    Role: 封闭与半封闭储层（1A 封闭右边界模型）压力响应与经盖层泄压经典模型。
+
+--------------------------------------------------------------------------------
+三、第 2 组：储盖渗透率差异（2A 解耦 vs 2B Leverett 耦合）与毛细突破机理
+--------------------------------------------------------------------------------
+[8] Birkholzer, J. T., Zhou, Q., & Tsang, C.-F. (2009).
+    Title: Large-scale impact of CO2 storage in deep saline aquifers: A sensitivity study on pressure response in stratified systems
+    Journal: International Journal of Greenhouse Gas Control, 3(2), 181–194.
+    DOI: https://doi.org/10.1016/j.ijggc.2008.08.002
+    Open-Access (LBNL eScholarship): https://escholarship.org/uc/item/1x38x43h
+    Role: 跨 5 个数量级扫描盖层渗透率（第 2A 组设计蓝本），揭示盖层渗透率对储层超压与盐水泄压的调控机制。
+
+[9] Busch, A., & Amann-Hildenbrand, A. (2013).
+    Title: Predicting capillarity of mudrocks
+    Journal: Marine and Petroleum Geology, 45, 208–223.
+    DOI: https://doi.org/10.1016/j.marpetgeo.2013.05.005
+    Role: 汇总 200 余块泥岩岩心数据，建立泥岩渗透率与毛细突破压力耦合关系（第 2B 组核心依据）。
+
+[10] Hildenbrand, A., Schlömer, S., Krooss, B. M., & Littke, R. (2004).
+     Title: Gas breakthrough experiments on pelitic rocks: comparative study with N2, CO2 and CH4
+     Journal: Geofluids, 4(1), 61–80.
+     DOI: https://doi.org/10.1046/j.1468-8123.2004.00077.x
+     Role: 泥岩 CO2 突破实验经典文献，明确毛细进气门槛与突破后有效气相渗透率的两阶段特征。
+
+[11] Leverett, M. C. (1941).
+     Title: Capillary Behavior in Porous Solids
+     Journal: Transactions of the AIME, 142(01), 152–169.
+     DOI: https://doi.org/10.2118/941152-G
+     Role: Leverett J-函数理论（p_b 正比于 sqrt(phi/k)），第 2B 组渗透率–进气压耦合标度公式来源。
+
+--------------------------------------------------------------------------------
+四、第 3 组：盖层厚度（4–100 m）与盖层封存完整性综合综述
+--------------------------------------------------------------------------------
+[12] Song, J., & Zhang, D. (2013).
+     Title: Comprehensive Review of Caprock-Sealing Mechanisms for Geologic Carbon Sequestration
+     Journal: Environmental Science & Technology, 47(1), 9–22.
+     DOI: https://doi.org/10.1021/es301610p
+     Role: 盖层毛细封堵、穿层突破时间、渗透率与厚度综合影响的权威综述（高引经典）。
+
+[13] Cavanagh, A. J., & Haszeldine, R. S. (2014).
+     Title: The Sleipner storage site: Capillary flow modeling of a layered CO2 plume requires fractured shale barriers within the Utsira Formation
+     Journal: International Journal of Greenhouse Gas Control, 21, 101–112.
+     DOI: https://doi.org/10.1016/j.ijggc.2013.11.017
+     Role: Sleipner 浅海多层泥岩薄夹层与厚区域盖层（>100 m）CO2 突破对比案例。
+
+[14] Al-Khdheeawi, E. A., Vialle, S., Barifcani, A., Sarmadivaleh, M., & Iglauer, S. (2017).
+     Title: Impact of reservoir wettability and heterogeneity on CO2-plume migration and trapping capacity
+     Journal: International Journal of Greenhouse Gas Control, 58, 142–158.
+     DOI: https://doi.org/10.1016/j.ijggc.2017.01.012
+     Role: 储盖毛细属性与几何尺度对 CO2 羽流垂向突破与捕集效率影响。
+
+[15] Kopp, A., Class, H., & Helmig, R. (2009).
+     Title: Investigations on CO2 storage capacity in saline aquifers—Part 1: Dimensional analysis of flow processes and reservoir characteristics
+     Journal: International Journal of Greenhouse Gas Control, 3(3), 263–276.
+     DOI: https://doi.org/10.1016/j.ijggc.2008.10.002
+     Role: 重力数、毛细数与渗透率比等无量纲数分析框架参考。
+================================================================================

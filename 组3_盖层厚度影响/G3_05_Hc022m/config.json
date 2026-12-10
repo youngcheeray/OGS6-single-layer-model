@@ -1,0 +1,15 @@
+{
+  "case_id": "G3_05_Hc022m",
+  "label": "H_c = 22 m",
+  "group": "组3_盖层厚度影响",
+  "subgroup": "盖层厚度扫描",
+  "axially_symmetric": true,
+  "dip_deg": 0.0,
+  "right_bc": "closed",
+  "h_cap": 22.0,
+  "dp_inj_MPa": 1.5,
+  "t_end_yr": 300.0,
+  "epsilons": "50.0 5.0",
+  "initial_dt_s": 7200.0,
+  "damping": 0.7
+}

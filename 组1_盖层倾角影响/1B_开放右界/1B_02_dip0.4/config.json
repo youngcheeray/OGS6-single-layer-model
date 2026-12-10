@@ -1,0 +1,11 @@
+{
+  "case_id": "1B_02_dip0.4",
+  "label": "1B 开放右界 θ=0.4°",
+  "group": "组1_盖层倾角影响",
+  "subgroup": "1B_开放右界",
+  "dip_deg": 0.4,
+  "right_bc": "open",
+  "h_cap": 16.0,
+  "dp_inj_MPa": 1.5,
+  "t_end_yr": 300.0
+}

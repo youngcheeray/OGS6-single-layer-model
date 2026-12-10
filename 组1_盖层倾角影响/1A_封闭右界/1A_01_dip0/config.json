@@ -1,0 +1,11 @@
+{
+  "case_id": "1A_01_dip0",
+  "label": "1A 封闭右界 θ=0°",
+  "group": "组1_盖层倾角影响",
+  "subgroup": "1A_封闭右界",
+  "dip_deg": 0.0,
+  "right_bc": "closed",
+  "h_cap": 16.0,
+  "dp_inj_MPa": 1.5,
+  "t_end_yr": 300.0
+}

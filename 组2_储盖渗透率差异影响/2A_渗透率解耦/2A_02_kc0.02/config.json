@@ -1,0 +1,16 @@
+{
+  "case_id": "2A_02_kc0.02",
+  "label": "2A k_c=0.02mD (p_b=0.30)",
+  "group": "组2_储盖渗透率差异影响",
+  "subgroup": "2A_渗透率解耦",
+  "axially_symmetric": true,
+  "dip_deg": 0.0,
+  "right_bc": "closed",
+  "h_cap": 16.0,
+  "cap_props": {
+    "k_mD": 0.02,
+    "pb_Pa": 300000.0
+  },
+  "dp_inj_MPa": 1.5,
+  "t_end_yr": 300.0
+}

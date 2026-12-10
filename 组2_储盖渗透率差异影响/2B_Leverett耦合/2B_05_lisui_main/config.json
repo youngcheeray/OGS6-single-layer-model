@@ -1,0 +1,19 @@
+{
+  "case_id": "2B_05_lisui_main",
+  "label": "2B 丽水主力盖层1-2 (0.002mD, 1.0MPa)",
+  "group": "组2_储盖渗透率差异影响",
+  "subgroup": "2B_Leverett耦合",
+  "axially_symmetric": true,
+  "is_lisui_main": true,
+  "dip_deg": 0.0,
+  "right_bc": "closed",
+  "h_cap": 16.0,
+  "cap_props": {
+    "k_mD": 0.002,
+    "pb_Pa": 1000000.0,
+    "phi": 0.05,
+    "swr": 0.35
+  },
+  "dp_inj_MPa": 1.5,
+  "t_end_yr": 300.0
+}
